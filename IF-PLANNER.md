@@ -1,4 +1,3 @@
-#IF PLANNER
 Bem-vindo ao **IF PLANNER**! Este aplicativo foi desenvolvido para facilitar o agendamento de eventos, permitindo que os usuários organizem suas atividades de forma prática e eficiente.
 
 ## Visão Geral
