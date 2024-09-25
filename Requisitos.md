@@ -47,5 +47,7 @@
    - O aplicativo deve ser compatível com dispositivos Android, utilizando o Expo.
      -  O projeto é construído utilizando o Expo, garantindo compatibilidade.
 
-
+4. **Segurança**
+   - O aplicativo deve garantir que os dados do usuário sejam armazenados de forma segura.
+     - O SQLite é usado de forma básica; considerações adicionais podem ser necessárias para segurança em produção.
 
