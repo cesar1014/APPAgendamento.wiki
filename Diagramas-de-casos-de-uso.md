@@ -10,9 +10,8 @@
 ![WhatsApp Image 2024-09-24 at 22 13 01](https://github.com/user-attachments/assets/a6d21803-b656-48b5-a94d-6ba6b0295bba)
 
 
-3. **Exibição de Agendamento
+3. **Exibição de Agendamentos**
 ![WhatsApp Image 2024-09-24 at 22 13 59](https://github.com/user-attachments/assets/57ef4cab-9772-41fc-8a1e-963352c114f8)
-s**
 
 4. **Criação de Agendamentos**
 ![WhatsApp Image 2024-09-24 at 22 14 53](https://github.com/user-attachments/assets/2eaef3c3-6de3-4241-a204-8e97664a7673)
