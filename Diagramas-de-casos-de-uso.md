@@ -26,7 +26,10 @@ s**
 
 7. **Seleção de Data**
    
+![WhatsApp Image 2024-09-24 at 22 59 06](https://github.com/user-attachments/assets/a3f07502-ae70-44ca-a966-51ae0c7d9470)
+
 
 8. **Validação de Dados**
- .
+![WhatsApp Image 2024-09-24 at 22 59 16](https://github.com/user-attachments/assets/91b83600-e49e-4551-baeb-cab0cef9e099)
+
 
