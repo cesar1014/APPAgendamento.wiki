@@ -3,6 +3,7 @@
 ## Requisitos Funcionais
 
 1. **Autenticação do Usuário**
+
 ![WhatsApp Image 2024-09-24 at 22 11 52](https://github.com/user-attachments/assets/d755d3d3-ad56-4cef-b055-6be9d9edcd69)
 
 2. **Navegação entre Telas**
