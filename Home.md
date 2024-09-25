@@ -17,4 +17,5 @@ Este projeto foi desenvolvido utilizando:
 
 # DOCUMENTAÇÃO
 ## [Diagrama de sequência](https://github.com/cesar1014/APPAgendamento/wiki/diagrama-de-sequ%C3%AAncia)
+## [Diagrama de classe](https://github.com/cesar1014/APPAgendamento/wiki/Diagrama-de-classe)
 ## [Requisitos Funcionais e Não Funcionais](https://github.com/cesar1014/APPAgendamento/wiki/Requisitos)
