@@ -5,7 +5,7 @@
 
 | Campo               | Tipo       | Descrição                                      |
 |---------------------|------------|------------------------------------------------|
-| id                  | Primary Key| Identificador único do agendamento             |
+| id                   Primary Key   Identificador único do agendamento             |
 |                     |  INTEGER   |                                                |
 | date                | Date       | Data do agendamento                            |
 | time                | Time       | Hora do agendamento                            |
