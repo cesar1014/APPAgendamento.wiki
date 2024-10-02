@@ -4,7 +4,7 @@
 ### Tabela: APPOINTMENTS
 
 | Campo               | Tipo       |   Nulo?  | Descrição                                      |
-|---------------------|------------|---------------------------------------------------------|
+|---------------------|------------|----------|------------------------------------------------|
 | id                  | Primary KEY|   AUTO   | Identificador único do agendamento             |
 | date                | Text       | NOT NULL | Data do agendamento                            |
 | time                | Text       | NOT NULL | Hora do agendamento                            |
