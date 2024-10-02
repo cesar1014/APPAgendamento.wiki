@@ -3,22 +3,12 @@
 
 ### Tabela: APPOINTMENTS
 
-| Campo               | Tipo       | Descrição                                      |
-|---------------------|------------|------------------------------------------------|
-| id                   Primary Key   Identificador único do agendamento             |
-|                     |  INTEGER   |                                                |
-| date                | Date       | Data do agendamento                            |
-| time                | Time       | Hora do agendamento                            |
-| name                | String     | Nome do cliente                                |
-| phone               | String     | Número de telefone do cliente                  |
-| serviceDescription  | String     | Descrição do serviço a ser realizado           |
-| userId              | String     | Identificador único do usuário associado       |
+| Campo               | Tipo       |   Nulo?  | Descrição                                      |
+|---------------------|------------|---------------------------------------------------------|
+| id                  | Primary KEY|   AUTO   | Identificador único do agendamento             |
+| date                | Text       | NOT NULL | Data do agendamento                            |
+| time                | Text       | NOT NULL | Hora do agendamento                            |
+| name                | Text       | NOT NULL | Nome do cliente                                |
+| phone               | Text       | NOT NULL | Número de telefone do cliente                  |
+| serviceDescription  | Text       | NOT NULL | Descrição do serviço a ser realizado           |
 
-### Tabela: USERS
-
-| Campo   | Tipo   | Descrição                                 |
-|---------|--------|-------------------------------------------|
-| id      | String | Identificador único do usuário            |
-| name    | String | Nome do usuário                           |
-| email   | String | Endereço de e-mail do usuário             |
-| password| String | Senha do usuário (armazenada de forma segura) |
