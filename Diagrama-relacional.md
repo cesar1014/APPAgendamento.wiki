@@ -5,7 +5,7 @@
 
 | Campo               | Tipo       |   Nulo?  | Descrição                                      |
 |---------------------|------------|----------|------------------------------------------------|
-| id                  | Primary KEY|   AUTO   | Identificador único do agendamento             |
+| id                  | PK INTEGER | NOT NULL | Identificador único do agendamento             |
 | date                | Text       | NOT NULL | Data do agendamento                            |
 | time                | Text       | NOT NULL | Hora do agendamento                            |
 | name                | Text       | NOT NULL | Nome do cliente                                |
