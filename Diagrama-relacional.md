@@ -1,4 +1,5 @@
 # Diagrama Relacional
+Imagem ainda está errada
 ![image](https://github.com/user-attachments/assets/f9fa231c-4751-408f-a793-4b5cfe9cbc7c)
 
 ### Tabela: APPOINTMENTS
