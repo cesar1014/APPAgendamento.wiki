@@ -13,3 +13,11 @@ Imagem ainda está errada
 | phone               | Text       | NOT NULL | Número de telefone do cliente                  |
 | serviceDescription  | Text       | NOT NULL | Descrição do serviço a ser realizado           |
 
+
+### Tabela: SERVICES
+
+| Campo               | Tipo       |   Nulo?  | Descrição                                      |
+|---------------------|------------|----------|------------------------------------------------|
+| id                  | PK INTEGER | NOT NULL | Identificador único do serviço                 |
+| serviceName         | Text       | NOT NULL | Nome do serviço                                |
+| isFavorite          | INTEGER    | NOT NULL | Serviço favorito                               |
