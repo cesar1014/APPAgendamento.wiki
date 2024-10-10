@@ -1,6 +1,6 @@
 #Diagrama de classe
 
-![image](https://github.com/user-attachments/assets/28472fe2-19d2-48fd-a7e1-32f818cdc3f0)
+![image](https://github.com/caueshadow/Trabalho/blob/master/Diagrama%20de%20Classe.PNG)
 
 
 # Dicionário de Dados
