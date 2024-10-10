@@ -1,6 +1,6 @@
 # Diagrama Relacional
 Imagem ainda está errada
-![image](blob:https://web.whatsapp.com/5260970f-433f-4ecd-ae6e-316793760f5e
+![image](https://web.whatsapp.com/5260970f-433f-4ecd-ae6e-316793760f5e
 
 ### Tabela: APPOINTMENTS
 
