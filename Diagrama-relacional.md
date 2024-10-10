@@ -1,5 +1,5 @@
 # Diagrama Relacional
-Imagem ainda está errada
+
 ![](https://github.com/caueshadow/Trabalho/blob/master/Diagrama%20Relacional.PNG)
 
 ### Tabela: APPOINTMENTS
