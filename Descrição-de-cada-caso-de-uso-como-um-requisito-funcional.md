@@ -1,4 +1,4 @@
-# Requisitos Funcionais do Sistema de Agendamentos
+
 
 ## 1. Cadastro de Agendamentos
 - **RF1:** O sistema deve permitir que o usuário crie um novo agendamento, informando nome, telefone, descrição do serviço, data e hora.
