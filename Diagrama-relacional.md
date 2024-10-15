@@ -33,11 +33,17 @@
 
 ### Tabela: SERVICE_COLABORADORES
 
-| Campo               | Tipo       |   Nulo?  | Descrição                                      |
-|---------------------|------------|----------|------------------------------------------------|
-| serviceId           | PK INTEGER | NOT NULL | Identificador do serviço do colaborador        |
-| colabororId         | PK INTEGER | NOT NULL | Identificador do colaborador que fará o serviço|
-| time                | Text       | NOT NULL | Hora do agendamento                            |
-| name                | Text       | NOT NULL | Nome do cliente                                |
-| phone               | Text       | NOT NULL | Número de telefone do cliente                  |
-| serviceDescription  | Text       | NOT NULL | Descrição do serviço a ser realizado           |
+| Campo               | Tipo       |   Nulo?  | Chave Estrangeira |  Descrição                                     |
+|---------------------|------------|----------|--------------------------------------------------------------------|
+| serviceId           | PK INTEGER | NOT NULL | services(id)      | Identificador estrangeiro da tabela services   |
+| colabororId         | PK INTEGER | NOT NULL | colaboradores(id) | Identificador estrangeiro da tabela colaborares|
+
+
+### Tabela: ATENDIMENTOS
+
+| Campo               | Tipo       |   Nulo?  | Chave Estrangeira |  Descrição                                      |
+|---------------------|------------|----------|---------------------------------------------------------------------|
+| Id                  | PK INTEGER | NOT NULL |       Não         | Identificador único do atendimento              |
+| appointmentId       | INTEGER    | NOT NULL |  appointments(id) | Identificador estrangeiro da tabela appointments|
+| serviceDescription  | Text       | NOT NULL |       Não         | Descrição do serviço a ser feito                |
+| colabororId         | INTEGER    | NOT NULL | colaboradores(id) | Identificador estrangeiro da tabela colaborares |
