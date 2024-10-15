@@ -34,7 +34,7 @@
 ### Tabela: SERVICE_COLABORADORES
 
 | Campo               | Tipo       |   Nulo?  | Chave Estrangeira |  Descrição                                     |
-|---------------------|------------|----------|--------------------------------------------------------------------|
+|---------------------|------------|----------|-------------------|------------------------------------------------|
 | serviceId           | PK INTEGER | NOT NULL | services(id)      | Identificador estrangeiro da tabela services   |
 | colabororId         | PK INTEGER | NOT NULL | colaboradores(id) | Identificador estrangeiro da tabela colaborares|
 
@@ -42,7 +42,7 @@
 ### Tabela: ATENDIMENTOS
 
 | Campo               | Tipo       |   Nulo?  | Chave Estrangeira |  Descrição                                      |
-|---------------------|------------|----------|---------------------------------------------------------------------|
+|---------------------|------------|----------|-------------------|-------------------------------------------------|
 | Id                  | PK INTEGER | NOT NULL |       Não         | Identificador único do atendimento              |
 | appointmentId       | INTEGER    | NOT NULL |  appointments(id) | Identificador estrangeiro da tabela appointments|
 | serviceDescription  | Text       | NOT NULL |       Não         | Descrição do serviço a ser feito                |
