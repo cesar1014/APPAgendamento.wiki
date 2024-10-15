@@ -1,26 +1,41 @@
 #Diagrama de classe
 
-![image](https://github.com/caueshadow/Trabalho/blob/master/Diagrama%20de%20Classe.PNG)
 
 
-# Dicionário de Dados
 
-### Tabela: APPOINTMENTS
+### Tabela de Classes
 
-| Campo               | Tipo       |   Nulo?  | Descrição                                      |
-|---------------------|------------|----------|------------------------------------------------|
-| id                  | PK INTEGER | NOT NULL | Identificador único do agendamento             |
-| date                | Text       | NOT NULL | Data do agendamento                            |
-| time                | Text       | NOT NULL | Hora do agendamento                            |
-| name                | Text       | NOT NULL | Nome do cliente                                |
-| phone               | Text       | NOT NULL | Número de telefone do cliente                  |
-| serviceDescription  | Text       | NOT NULL | Descrição do serviço a ser realizado           |
+| Classe               | Atributos                                             | Métodos                                               | Descrição                                      |
+|---------------------|------------------------------------------------------|------------------------------------------------------|------------------------------------------------|
+| **Agendamento**     | `int id`                                            |                                                      | Representa um agendamento com suas propriedades. |
+|                     | `string nome`                                       |                                                      | Nome do cliente.                              |
+|                     | `string telefone`                                   |                                                      | Telefone do cliente.                          |
+|                     | `string data`                                       |                                                      | Data do agendamento.                          |
+|                     | `string hora`                                       |                                                      | Hora do agendamento.                          |
+|                     | `string descricaoServico`                            |                                                      | Descrição do serviço agendado.               |
+|                     | `string colaboradorNome`                            |                                                      | Nome do colaborador associado ao agendamento. |
 
+| Classe               | Atributos                                             | Métodos                                               | Descrição                                      |
+|---------------------|------------------------------------------------------|------------------------------------------------------|------------------------------------------------|
+| **TelaInicial**     | `list<Agendamento> agendamentos`                    | `carregarAgendamentos()`                             | Controla a lógica da tela inicial.            |
+|                     | `list<Agendamento> agendamentosFiltrados`          | `manipularMudancaData(event, data)`                 | Gerencia os agendamentos a serem exibidos.   |
+|                     | `Date dataSelecionada`                               | `manipularExclusao(agendamento)`                    | Armazena a data selecionada para o filtro.   |
+|                     | `boolean mostrarSelecionadorData`                    | `manipularEdicao(agendamento)`                      | Controla a exibição do seletor de data.      |
+|                     |                                                      | `iniciarAtendimento(agendamento)`                   | Inicia o atendimento para o agendamento.      |
+|                     |                                                      | `limparFiltro()`                                     | Limpa o filtro aplicado.                      |
 
-### Tabela: SERVICES
+| Classe               | Atributos                                             | Métodos                                               | Descrição                                      |
+|---------------------|------------------------------------------------------|------------------------------------------------------|------------------------------------------------|
+| **CartaoAgendamento**| `Agendamento agendamento`                           | `obterIconePeriodo(hora)`                            | Exibe um único agendamento e suas ações.      |
+|                     | `boolean mostrarAcoes`                               | `renderizar()`                                       | Controla a exibição das ações disponíveis.    |
 
-| Campo               | Tipo       |   Nulo?  | Descrição                                      |
-|---------------------|------------|----------|------------------------------------------------|
-| id                  | PK INTEGER | NOT NULL | Identificador único do serviço                 |
-| serviceName         | Text       | NOT NULL | Nome do serviço                                |
-| isFavorite          | INTEGER    | NOT NULL | Serviço favorito                               |
+| Classe               | Atributos                                             | Métodos                                               | Descrição                                      |
+|---------------------|------------------------------------------------------|------------------------------------------------------|------------------------------------------------|
+| **ContextoTema**    | `string tema`                                        |                                                      | Contém informações sobre o tema do aplicativo. |
+|                     | `boolean modoEscuro`                                |                                                      | Indica se o aplicativo está no modo escuro.   |
+
+| Classe               | Atributos                                             | Métodos                                               | Descrição                                      |
+|---------------------|------------------------------------------------------|------------------------------------------------------|------------------------------------------------|
+| **SeletorDataHora** | `Date valor`                                         | `aoMudar(event, data)`                               | Representa o seletor de data no aplicativo.    |
+|                     | `modo`                                              |                                                      | Indica o modo de exibição do seletor.         |
+|                     | `exibir`                                            |                                                      | Indica como o seletor é exibido.              |
