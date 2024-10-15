@@ -1,6 +1,6 @@
 # Diagrama Relacional
 
-[![](https://lucid.app/lucidchart/e1df6b5e-a15a-4b55-a6a3-2abf3cf85e93/edit?viewport_loc=345%2C-72%2C1691%2C1092%2C0_0&invitationId=inv_58294921-0c15-43cf-acc8-f6a8bbbbf6c2)](https://lucid.app/publicSegments/view/3b51b40e-0de5-4b54-8b72-f6f9b5fadab8/image.png)
+![](https://lucid.app/publicSegments/view/3b51b40e-0de5-4b54-8b72-f6f9b5fadab8/image.png)
 
 ### Tabela: APPOINTMENTS
 
