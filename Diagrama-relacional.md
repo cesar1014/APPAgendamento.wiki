@@ -1,6 +1,6 @@
 # Diagrama Relacional
 
-![](https://github.com/caueshadow/Trabalho/blob/master/Diagrama%20Relacional.PNG)
+![](https://lucid.app/lucidchart/e1df6b5e-a15a-4b55-a6a3-2abf3cf85e93/edit?viewport_loc=340%2C108%2C2994%2C1466%2C0_0&invitationId=inv_58294921-0c15-43cf-acc8-f6a8bbbbf6c2)
 
 ### Tabela: APPOINTMENTS
 
