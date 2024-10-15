@@ -1,4 +1,4 @@
-![](https://www.mermaidchart.com/app/projects/7d100473-056a-4059-a5ed-84f2bc150fea/diagrams/85b2ca9b-726b-4721-94b0-c2ffcf928e39/version/v0.1/edit)
+
 # Diagrama de Sequência
 
 O diagrama de sequência representa a interação entre os componentes do aplicativo durante o processo de agendamento. Ele ilustra as seguintes etapas principais:
