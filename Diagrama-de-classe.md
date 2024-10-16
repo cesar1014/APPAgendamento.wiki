@@ -1,41 +1,19 @@
 #Diagrama de classe
 
-
-![Untitled diagram-2024-10-15-231328](https://github.com/user-attachments/assets/f6617414-d81a-4969-b06d-4cba320de740)
-
+![Untitled diagram-2024-10-16-021358](https://github.com/user-attachments/assets/5408d7e2-aad5-4ae6-ab78-08486365bbfc)
 
 
-| Classe               | Atributos                                             | Métodos                                               | Descrição                                      |
-|---------------------|------------------------------------------------------|------------------------------------------------------|------------------------------------------------|
-| **Agendamento**     | `int id`                                            |                                                      | Representa um agendamento com suas propriedades. |
-|                     | `string nome`                                       |                                                      | Nome do cliente.                              |
-|                     | `string telefone`                                   |                                                      | Telefone do cliente.                          |
-|                     | `string data`                                       |                                                      | Data do agendamento.                          |
-|                     | `string hora`                                       |                                                      | Hora do agendamento.                          |
-|                     | `string descricaoServico`                            |                                                      | Descrição do serviço agendado.               |
-|                     | `string colaboradorNome`                            |                                                      | Nome do colaborador associado ao agendamento. |
-
-| Classe               | Atributos                                             | Métodos                                               | Descrição                                      |
-|---------------------|------------------------------------------------------|------------------------------------------------------|------------------------------------------------|
-| **TelaInicial**     | `list<Agendamento> agendamentos`                    | `carregarAgendamentos()`                             | Controla a lógica da tela inicial.            |
-|                     | `list<Agendamento> agendamentosFiltrados`          | `manipularMudancaData(event, data)`                 | Gerencia os agendamentos a serem exibidos.   |
-|                     | `Date dataSelecionada`                               | `manipularExclusao(agendamento)`                    | Armazena a data selecionada para o filtro.   |
-|                     | `boolean mostrarSelecionadorData`                    | `manipularEdicao(agendamento)`                      | Controla a exibição do seletor de data.      |
-|                     |                                                      | `iniciarAtendimento(agendamento)`                   | Inicia o atendimento para o agendamento.      |
-|                     |                                                      | `limparFiltro()`                                     | Limpa o filtro aplicado.                      |
-
-| Classe               | Atributos                                             | Métodos                                               | Descrição                                      |
-|---------------------|------------------------------------------------------|------------------------------------------------------|------------------------------------------------|
-| **CartaoAgendamento**| `Agendamento agendamento`                           | `obterIconePeriodo(hora)`                            | Exibe um único agendamento e suas ações.      |
-|                     | `boolean mostrarAcoes`                               | `renderizar()`                                       | Controla a exibição das ações disponíveis.    |
-
-| Classe               | Atributos                                             | Métodos                                               | Descrição                                      |
-|---------------------|------------------------------------------------------|------------------------------------------------------|------------------------------------------------|
-| **ContextoTema**    | `string tema`                                        |                                                      | Contém informações sobre o tema do aplicativo. |
-|                     | `boolean modoEscuro`                                |                                                      | Indica se o aplicativo está no modo escuro.   |
-
-| Classe               | Atributos                                             | Métodos                                               | Descrição                                      |
-|---------------------|------------------------------------------------------|------------------------------------------------------|------------------------------------------------|
-| **SeletorDataHora** | `Date valor`                                         | `aoMudar(event, data)`                               | Representa o seletor de data no aplicativo.    |
-|                     | `modo`                                              |                                                      | Indica o modo de exibição do seletor.         |
-|                     | `exibir`                                            |                                                      | Indica como o seletor é exibido.              |
+| **Classe**                     | **Atributos**                                                                 | **Métodos**                                                               |
+|--------------------------------|-------------------------------------------------------------------------------|---------------------------------------------------------------------------|
+| **App**                        | - `isDbReady: boolean` <br>- `appointments: Atendimento[]`                    | - `initializeDatabase(): Promise<void>` <br>- `handleSetAppointments(newAppointments: Atendimento[]): void`  |
+| **TelaInicial**                | - `appointments: Atendimento[]`                                                | - `renderizar(): void` <br>- `navegarParaAgendamentos(): void`         |
+| **TelaAgendamentos**           | - `appointments: Atendimento[]`                                                | - `adicionarAtendimento(appointment: Atendimento): void` <br>- `editarAtendimento(appointment: Atendimento): void` <br>- `deletarAtendimento(appointmentId: number): void` <br>- `filtrarAtendimentos(data: Date): Atendimento[]` |
+| **TelaAtendimento**            | - `appointment: Atendimento`                                                   | - `finalizarAtendimento(): void` <br>- `atualizarStatusAtendimento(status: string): void` |
+| **TelaGerenciar**              | - N/A                                                                          | - `navegarParaServicos(): void` <br>- `navegarParaColaboradores(): void` <br>- `navegarParaAtendimentosConcluidos(): void` |
+| **TelaServicos**               | - `servicos: Servico[]`                                                       | - `adicionarServico(service: Servico): void` <br>- `editarServico(service: Servico): void` <br>- `deletarServico(serviceId: number): void` <br>- `listarServicos(): Servico[]` |
+| **TelaColaboradores**          | - `colaboradores: Colaborador[]`                                              | - `adicionarColaborador(collaborator: Colaborador): void` <br>- `editarColaborador(collaborator: Colaborador): void` <br>- `deletarColaborador(collaboratorId: number): void` <br>- `listarColaboradores(): Colaborador[]` |
+| **TelaAtendimentosConcluidos** | - `atendimentosConcluidos: Atendimento[]`                                     | - `visualizarAtendimentosConcluidos(): void` <br>- `deletarAtendimentoConcluido(appointmentId: number): void` <br>- `filtrarAtendimentosConcluidos(data: Date): Atendimento[]` |
+| **BancoDeDados**               | - N/A                                                                          | - `criarTabelasSeNecessario(): Promise<void>` <br>- `obterAtendimentos(): Promise<Atendimento[]>` <br>- `inicializarServicosPadrao(): Promise<void>` <br>- `verificarExistenciaTabelas(): Promise<boolean>` <br>- `adicionarAtendimento(appointment: Atendimento): Promise<void>` <br>- `atualizarAtendimento(appointment: Atendimento): Promise<void>` <br>- `deletarAtendimento(appointmentId: number): Promise<void>` <br>- `adicionarServico(service: Servico): Promise<void>` <br>- `atualizarServico(service: Servico): Promise<void>` <br>- `deletarServico(serviceId: number): Promise<void>` <br>- `adicionarColaborador(collaborator: Colaborador): Promise<void>` <br>- `atualizarColaborador(collaborator: Colaborador): Promise<void>` <br>- `deletarColaborador(collaboratorId: number): Promise<void>` |
+| **Atendimento**                | - `id: number` <br>- `data: Date` <br>- `serviceId: number` <br>- `collaboratorId: number` <br>- `status: string` | - N/A                                                                     |
+| **Servico**                    | - `id: number` <br>- `nome: string` <br>- `preco: number`                   | - N/A                                                                     |
+| **Colaborador**                | - `id: number` <br>- `nome: string` <br>- `cargo: string`                   | - N/A                                                                     |
