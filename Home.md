@@ -30,7 +30,7 @@ Essas funcionalidades visam proporcionar uma experiência de uso prática e efic
 # DOCUMENTAÇÃO
 ## [Diagrama de sequência](https://github.com/cesar1014/APPAgendamento/wiki/diagrama-de-sequ%C3%AAncia)
 ## [Diagrama de classe](https://github.com/cesar1014/APPAgendamento/wiki/Diagrama-de-classe)
-## [Requisitos Funcionais e Não Funcionais](https://github.com/cesar1014/APPAgendamento/wiki/Requisitos)
+## [Requisitos Não Funcionais](https://github.com/cesar1014/APPAgendamento/wiki/Requisitos-não-Funcionais)
 ## [Diagrama Relacional](https://github.com/cesar1014/APPAgendamento/wiki/Diagrama-relacional)
 ## [Descrição de cada caso de uso como um requisito funcional](https://github.com/cesar1014/APPAgendamento/wiki/Descri%C3%A7%C3%A3o-de-cada-caso-de-uso-como-um-requisito-funcional)
 ## [Diagramas de casos de uso](https://github.com/cesar1014/APPAgendamento/wiki/Diagramas-de-casos-de-uso)
