@@ -1,4 +1,5 @@
-![](https://github.com/cesar1014/APPAgendamento/blob/main/assets/Untitled%20diagram-2024-10-15-230910.png)
+
+![Untitled diagram-2024-10-15-230910](https://github.com/user-attachments/assets/a06edc6a-e9d7-4eb2-b30a-fb560ddaf5d0)
 # Diagrama de Sequência
 
 O diagrama de sequência representa a interação entre os componentes do aplicativo durante o processo de agendamento. Ele ilustra as seguintes etapas principais:
