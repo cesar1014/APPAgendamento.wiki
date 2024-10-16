@@ -1,6 +1,6 @@
 #Diagrama de classe
 
-![](https://github.dev/cesar1014/APPAgendamento/blob/main/Untitled%20diagram-2024-10-15-231328%20(1).png)
+![Diagrama](https://raw.githubusercontent.com/cesar1014/APPAgendamento/main/assets/Untitled%20diagram-2024-10-15-231328.png)
 
 
 
