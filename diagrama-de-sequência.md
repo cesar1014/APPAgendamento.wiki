@@ -1,40 +1,31 @@
 
-![Untitled diagram-2024-10-16-004708](https://github.com/user-attachments/assets/9860a2f6-fe75-440c-962e-f641676fd3f5)
+![Untitled diagram-2024-10-16-220550](https://github.com/user-attachments/assets/ccdfce58-1363-4102-819e-7c70bdbc3fbc)
 
-# Diagrama de Sequência
 
-O diagrama de sequência representa a interação entre os componentes do aplicativo durante o processo de agendamento. Ele ilustra as seguintes etapas principais:
+# Inicialização do Aplicativo:
 
-1. **Abertura da Tela Inicial**:
-   - O usuário acessa a tela inicial do aplicativo.
-   - A tela inicial faz uma chamada ao banco de dados para obter a lista de agendamentos existentes.
+1. O usuário abre o aplicativo.
+2. O aplicativo inicializa o banco de dados, verificando ou criando as tabelas necessárias.
+3. A Tela Inicial é renderizada, oferecendo opções de navegação ao usuário.
 
-2. **Exibição dos Agendamentos**:
-   - O banco de dados retorna a lista de agendamentos para a tela inicial.
-   - A tela inicial exibe a lista de agendamentos ao usuário.
+# Visualização de Agendamentos:
 
-3. **Seleção de Data**:
-   - O usuário clica para selecionar uma data.
-   - A tela inicial exibe um seletor de data.
-   - O usuário escolhe uma data e a tela filtra os agendamentos de acordo com a data selecionada.
-   - A lista filtrada de agendamentos é exibida ao usuário.
+1. O usuário seleciona a opção "Agendamentos" na Tela Inicial.
+2. A Tela de Agendamentos solicita, através da API, a lista de agendamentos armazenados no banco de dados.
+3. A API consulta o banco e retorna os agendamentos para a tela, que os exibe ao usuário.
 
-4. **Início do Atendimento**:
-   - O usuário clica no botão "Iniciar Atendimento" em um dos agendamentos.
-   - O sistema navega para a tela de atendimento, que é exibida ao usuário.
+# Criação de Novo Agendamento:
 
-5. **Edição do Agendamento**:
-   - O usuário clica em "Alterar" em um agendamento.
-   - O sistema navega para a tela de edição, exibindo os dados do agendamento.
-   - O usuário edita os dados e confirma as alterações.
-   - O sistema atualiza os dados no banco de dados e busca a lista atualizada de agendamentos.
-   - A lista atualizada é exibida ao usuário.
+1. O usuário decide criar um novo agendamento.
+2. Navega para a **Tela de Serviços**, onde a API busca a lista de serviços disponíveis no banco de dados.
+3. O usuário escolhe um serviço e, em seguida, navega para a **Tela de Colaboradores**, que solicita a lista de colaboradores da API.
+4. Após selecionar um colaborador, o usuário confirma o agendamento.
+5. A API insere o novo agendamento no banco de dados e retorna uma confirmação para a tela.
 
-6. **Exclusão de Agendamento**:
-   - O usuário clica em "Excluir" em um agendamento.
-   - O sistema exibe um alerta de confirmação.
-   - O usuário confirma a exclusão.
-   - O sistema exclui o agendamento do banco de dados e busca a lista atualizada de agendamentos.
-   - A lista atualizada é exibida ao usuário.
+# Gerenciamento de Dados:
 
-Essas etapas destacam a interação fluida entre o usuário e o aplicativo, bem como a comunicação eficaz com o banco de dados para garantir que as informações sejam atualizadas e exibidas corretamente.
+1. O usuário pode acessar a tela de gerenciamento para gerenciar serviços, colaboradores ou agendamentos.
+2. Para cada uma dessas operações, a tela correspondente exibe os dados obtidos através da API.
+3. O usuário pode adicionar, editar ou excluir itens, e essas ações são refletidas no banco de dados através de chamadas à API.
+
+Essas etapas cobrem o processo de interação entre o usuário, as telas do aplicativo, a API e o banco de dados
