@@ -5,15 +5,27 @@ Bem-vindo ao **IF PLANNER**! Este aplicativo foi desenvolvido para facilitar o a
 A Tela Inicial serve como o ponto de partida para os usuários. Nela, os visitantes são recebidos com uma mensagem de boas-vindas que destaca a proposta do aplicativo: agendar eventos de maneira simples e intuitiva.
 
 ### Principais Funcionalidades
+- **Agendamento de Eventos:** Organize compromissos e atividades facilmente, selecionando data, horário, serviço e colaboradores envolvidos.
+- **Gerenciamento de Serviços e Colaboradores:** Adicione, edite ou exclua serviços e colaboradores, com a possibilidade de associar serviços específicos a cada colaborador.
+- **Exibição de Agendamentos Concluídos:** Visualize e filtre agendamentos já concluídos, com opções para editar ou excluir.
+- **Banco de Dados Local (SQLite):** Armazene seus agendamentos de forma segura no dispositivo, mesmo sem conexão à internet.
+- **Temas Personalizáveis:** Escolha entre modo claro e escuro, ajustando a interface conforme sua preferência.
+- **Interface Intuitiva:** Navegação fácil e fluida, projetada para proporcionar a melhor experiência ao usuário.
 
-- **Interface Amigável**: Uma tela inicial que apresenta uma mensagem clara e concisa.
-- **Navegação Rápida**: Um botão de navegação que direciona os usuários para a Tela de Agendamento, facilitando o acesso às principais funcionalidades do app.
+Essas funcionalidades visam proporcionar uma experiência de uso prática e eficiente, ajudando você a se manter organizado.
+
 
 ## Tecnologias Utilizadas
+- **React Native:** Framework para o desenvolvimento de aplicativos móveis multiplataforma, garantindo alta performance e uma experiência nativa.
+- **Expo:** Plataforma que facilita o desenvolvimento e a execução do aplicativo, permitindo uma integração ágil com diversos módulos e bibliotecas.
+- **SQLite:** Banco de dados local utilizado para armazenar agendamentos, serviços e colaboradores no dispositivo, oferecendo desempenho e confiabilidade, mesmo offline.
+- **React Navigation:** Biblioteca para gerenciamento de navegação no aplicativo, oferecendo uma experiência fluida entre as diferentes telas e funcionalidades.
+- **React Native Paper:** Conjunto de componentes de interface de usuário com design moderno e responsivo, alinhado com os padrões de Material Design.
+- **Async Storage:** Solução de armazenamento local para guardar preferências e dados do usuário, como temas e configurações, de forma persistente.
+- **React Context API:** Ferramenta para gerenciamento de estado global, utilizada para compartilhar dados e funções entre diferentes partes do aplicativo de maneira eficiente.
+- **Styled Components:** Biblioteca que permite criar estilos personalizados e dinâmicos diretamente nos componentes React, oferecendo flexibilidade na interface.
+- **DateTimePicker:** Componente que facilita a seleção de datas e horários de forma amigável, permitindo precisão no agendamento de eventos.
 
-Este projeto foi desenvolvido utilizando:
-- React Native
-- Expo
 
 # DOCUMENTAÇÃO
 ## [Diagrama de sequência](https://github.com/cesar1014/APPAgendamento/wiki/diagrama-de-sequ%C3%AAncia)
