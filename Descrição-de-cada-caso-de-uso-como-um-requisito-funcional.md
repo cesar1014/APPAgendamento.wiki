@@ -1,33 +1,84 @@
+# Casos de Uso
 
+## Caso de Uso 1: Iniciar Aplicativo
+- **Nome:** Iniciar Aplicativo
+- **Ator Principal:** Usuário
+- **Objetivo:** Permitir ao usuário iniciar o aplicativo e acessar a tela inicial.
+- **Pré-condições:** O aplicativo está instalado no dispositivo e o usuário tem permissão para usá-lo.
+- **Fluxo Principal:**
+  1. O usuário abre o aplicativo.
+  2. O sistema carrega a tela inicial.
+  3. O sistema exibe opções de navegação (Serviços, Colaboradores, Agendamentos, etc.).
+- **Pós-condições:** O usuário visualiza a tela inicial com as opções de navegação disponíveis.
 
-## 1. Cadastro de Agendamentos
-- **RF1**: O sistema deve permitir que o usuário crie um novo agendamento, informando nome, telefone, descrição do serviço, data e hora.
-- **RF2**: O sistema deve validar os dados do agendamento, garantindo que o nome e o telefone sejam preenchidos e que o telefone siga o formato específico (11 dígitos).
+## Caso de Uso 2: Visualizar Agendamentos
+- **Nome:** Visualizar Agendamentos
+- **Ator Principal:** Usuário
+- **Objetivo:** Exibir ao usuário a lista de agendamentos disponíveis.
+- **Pré-condições:** O usuário está na tela inicial e escolhe a opção "Agendamentos".
+- **Fluxo Principal:**
+  1. O usuário seleciona a opção "Agendamentos".
+  2. O sistema consulta o banco de dados através da API para obter os agendamentos.
+  3. O sistema exibe os agendamentos na tela.
+- **Pós-condições:** O usuário visualiza a lista de agendamentos e pode escolher um para editar ou visualizar detalhes.
 
-## 2. Edição de Agendamentos
-- **RF3**: O sistema deve permitir que o usuário edite um agendamento existente, atualizando nome, telefone, descrição do serviço, data e hora.
-- **RF4**: Ao editar um agendamento, o sistema deve ignorar a verificação de conflito de horários para o próprio agendamento em edição.
+## Caso de Uso 3: Criar Novo Agendamento
+- **Nome:** Criar Novo Agendamento
+- **Ator Principal:** Usuário
+- **Objetivo:** Permitir ao usuário criar um novo agendamento selecionando o serviço e o colaborador.
+- **Pré-condições:** O usuário está na tela de agendamentos.
+- **Fluxo Principal:**
+  1. O usuário clica no botão "Novo Agendamento".
+  2. O sistema redireciona o usuário para a tela de serviços.
+  3. O usuário seleciona um serviço.
+  4. O sistema redireciona o usuário para a tela de colaboradores.
+  5. O usuário seleciona um colaborador.
+  6. O sistema permite ao usuário confirmar a criação do agendamento.
+  7. O sistema armazena o agendamento no banco de dados.
+- **Pós-condições:** O agendamento é criado e salvo no banco de dados, e o usuário recebe uma confirmação.
 
-## 3. Exclusão de Agendamentos
-- **RF5**: O sistema deve permitir que o usuário exclua um agendamento existente, removendo-o do banco de dados.
-- **RF6**: O sistema deve exibir uma confirmação ao usuário antes de realizar a exclusão de um agendamento.
+## Caso de Uso 4: Visualizar Serviços
+- **Nome:** Visualizar Serviços
+- **Ator Principal:** Usuário
+- **Objetivo:** Exibir ao usuário a lista de serviços disponíveis.
+- **Pré-condições:** O usuário está na tela inicial ou acessando durante o processo de criação de um novo agendamento.
+- **Fluxo Principal:**
+  1. O usuário seleciona a opção "Serviços" na tela inicial ou durante o fluxo de agendamento.
+  2. O sistema consulta o banco de dados através da API para obter os serviços disponíveis.
+  3. O sistema exibe os serviços na tela.
+- **Pós-condições:** O usuário visualiza a lista de serviços disponíveis.
 
-## 4. Listagem de Agendamentos
-- **RF7**: O sistema deve exibir uma lista de todos os agendamentos cadastrados, ordenados por data e hora.
-- **RF8**: O sistema deve permitir que o usuário visualize detalhes de um agendamento ao tocar em sua linha na lista.
+## Caso de Uso 5: Visualizar Colaboradores
+- **Nome:** Visualizar Colaboradores
+- **Ator Principal:** Usuário
+- **Objetivo:** Exibir ao usuário a lista de colaboradores disponíveis.
+- **Pré-condições:** O usuário está na tela inicial ou acessando durante o processo de criação de um novo agendamento.
+- **Fluxo Principal:**
+  1. O usuário seleciona a opção "Colaboradores" na tela inicial ou durante o fluxo de agendamento.
+  2. O sistema consulta o banco de dados através da API para obter os colaboradores disponíveis.
+  3. O sistema exibe os colaboradores na tela.
+- **Pós-condições:** O usuário visualiza a lista de colaboradores disponíveis.
 
-## 5. Navegação
-- **RF9**: O sistema deve permitir a navegação entre a tela inicial (listagem de agendamentos) e a tela de agendamento (para criar ou editar agendamentos).
-- **RF10**: O sistema deve permitir que o usuário retorne à tela anterior a partir da tela de agendamentos.
+## Caso de Uso 6: Editar Agendamento
+- **Nome:** Editar Agendamento
+- **Ator Principal:** Usuário
+- **Objetivo:** Permitir ao usuário modificar um agendamento existente.
+- **Pré-condições:** O usuário visualizou a lista de agendamentos e selecionou um.
+- **Fluxo Principal:**
+  1. O usuário seleciona um agendamento da lista.
+  2. O sistema exibe os detalhes do agendamento.
+  3. O usuário altera os campos necessários (serviço, colaborador, data, hora, etc.).
+  4. O sistema salva as alterações no banco de dados.
+- **Pós-condições:** O agendamento é atualizado com as novas informações.
 
-## 6. Feedback ao Usuário
-- **RF11**: O sistema deve exibir mensagens de feedback (como alertas) após operações de sucesso ou erro, como ao salvar ou excluir um agendamento.
-- **RF12**: O sistema deve informar ao usuário se o horário selecionado já está ocupado por outro agendamento.
-
-## 7. Persistência de Dados
-- **RF13**: O sistema deve armazenar todos os agendamentos em um banco de dados SQLite, permitindo acesso persistente mesmo após o fechamento do aplicativo.
-- **RF14**: O sistema deve carregar os agendamentos do banco de dados ao iniciar a aplicação, exibindo-os na tela inicial.
-
-## 8. Data e Hora
-- **RF15**: O sistema deve permitir que o usuário selecione uma data futura para o agendamento, rejeitando datas passadas.
-- **RF16**: O sistema deve permitir que o usuário selecione um horário para o agendamento a partir de uma lista pré-definida (por exemplo, das 08:00 às 20:00).
+## Caso de Uso 7: Excluir Agendamento
+- **Nome:** Excluir Agendamento
+- **Ator Principal:** Usuário
+- **Objetivo:** Permitir ao usuário excluir um agendamento existente.
+- **Pré-condições:** O usuário visualizou a lista de agendamentos e selecionou um.
+- **Fluxo Principal:**
+  1. O usuário seleciona um agendamento da lista.
+  2. O sistema exibe uma opção para excluir o agendamento.
+  3. O usuário confirma a exclusão.
+  4. O sistema remove o agendamento do banco de dados.
+- **Pós-condições:** O agendamento é excluído do banco de dados.
