@@ -2,4 +2,5 @@
 
 ## Requisitos Funcionais
 
-![a](https://github.com/user-attachments/assets/bf5f720d-3bb8-4a60-8ed4-5c74d8be26c1)
+
+![Fundo para Panfleto em branco divertido colorido](https://github.com/user-attachments/assets/add48da9-37f1-45f2-a93b-c33b28b3e506)
