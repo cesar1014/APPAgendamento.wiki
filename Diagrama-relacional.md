@@ -3,7 +3,7 @@
 ![](https://lucid.app/publicSegments/view/3b51b40e-0de5-4b54-8b72-f6f9b5fadab8/image.png)
 
 ### Tabela: APPOINTMENTS
-
+Nesta tabela é armazenado cada agendamento feito pelo usuario.
 | Campo               | Tipo       |   Nulo?  | Descrição                                      |
 |---------------------|------------|----------|------------------------------------------------|
 | id                  | PK INTEGER | NOT NULL | Identificador único do agendamento             |
@@ -15,7 +15,7 @@
 
 
 ### Tabela: SERVICES
-
+Nesta tabela será armazenado os serviços oferecidos, onde eventualmente serão escolhidos pelo usuário.
 | Campo               | Tipo       |   Nulo?  | Descrição                                      |
 |---------------------|------------|----------|------------------------------------------------|
 | id                  | PK INTEGER | NOT NULL | Identificador único do serviço                 |
@@ -24,7 +24,7 @@
 
 
 ### Tabela: COLABORADORES
-
+Onde será cadastrado os colaboradores que efetuaram determinados serviços.
 | Campo               | Tipo       |   Nulo?  | Descrição                                      |
 |---------------------|------------|----------|------------------------------------------------|
 | id                  | PK INTEGER | NOT NULL | Identificador único do colaborador             |
@@ -32,7 +32,7 @@
 
 
 ### Tabela: SERVICE_COLABORADORES
-
+Tabela responsável por ligar um colaboradores a seus respectivos serviços oferecidos.
 | Campo               | Tipo       |   Nulo?  | Chave Estrangeira |  Descrição                                     |
 |---------------------|------------|----------|-------------------|------------------------------------------------|
 | serviceId           | PK INTEGER | NOT NULL | services(id)      | Identificador estrangeiro da tabela services   |
