@@ -6,4 +6,4 @@
 ### Usuário:
 O usuario é o ator responsavel por navegar e alterar as informações contidas no aplicativo.
 
-### 
+### Iniciar aplicativo
