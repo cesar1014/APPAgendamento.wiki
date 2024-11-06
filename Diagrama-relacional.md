@@ -40,7 +40,7 @@
 
 
 ### Tabela: ATENDIMENTOS
-
+Nesta tabela ficará registrado todos os atendimentos salvos pelo usuário, estando concluídos ou não.
 | Campo               | Tipo       |   Nulo?  | Chave Estrangeira |  Descrição                                      |
 |---------------------|------------|----------|-------------------|-------------------------------------------------|
 | Id                  | PK INTEGER | NOT NULL |       Não         | Identificador único do atendimento              |
