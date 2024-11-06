@@ -3,7 +3,7 @@
 ![](https://lucid.app/publicSegments/view/3b51b40e-0de5-4b54-8b72-f6f9b5fadab8/image.png)
 
 ### Tabela: APPOINTMENTS
-Nesta tabela é armazenado cada agendamento feito pelo usuario.
+Nesta tabela é armazenado cada agendamento feito pelo usuário.
 | Campo               | Tipo       |   Nulo?  | Descrição                                      |
 |---------------------|------------|----------|------------------------------------------------|
 | id                  | PK INTEGER | NOT NULL | Identificador único do agendamento             |
