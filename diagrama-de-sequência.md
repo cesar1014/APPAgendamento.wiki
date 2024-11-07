@@ -1,6 +1,7 @@
 # Diagrama de sequência
 
-![Untitled diagram-2024-11-07-001306](https://github.com/user-attachments/assets/72dfc0d4-d2ab-4219-8b85-e6a775a16250)
+
+![Untitled diagram-2024-11-07-002856](https://github.com/user-attachments/assets/4b84f33e-1dcb-4901-b135-bf3683f32642)
 
 
 ## 1. Inicialização do Aplicativo
