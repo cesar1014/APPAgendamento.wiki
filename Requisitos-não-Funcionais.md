@@ -1,3 +1,29 @@
+# Requisitos Funcionais
+
+| ID   | Requisito Funcional                                | Descrição                                                                                                                                                          |
+|------|----------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| RF01 | Criar Agendamento                                  | O sistema deve permitir que o usuário registre um novo agendamento, informando data, hora, serviço e colaborador. O status inicial deve ser "Pendente".          |
+| RF02 | Editar Agendamento                                 | O sistema deve permitir a atualização de um agendamento existente, permitindo modificar data, serviço, colaborador e status.                                      |
+| RF03 | Excluir Agendamento                                | O usuário deve poder excluir um agendamento específico, removendo-o permanentemente do sistema.                                                                   |
+| RF04 | Filtrar Agendamentos por Data                      | O sistema deve fornecer uma funcionalidade para visualização de agendamentos por uma data específica.                                                             |
+| RF05 | Adicionar Serviço                                  | O sistema deve permitir o cadastro de um novo serviço, onde o usuário informa nome e preço do serviço.                                                            |
+| RF06 | Editar Serviço                                     | O sistema deve permitir que o usuário edite as informações de um serviço, incluindo nome e preço.                                                                 |
+| RF07 | Excluir Serviço                                    | O usuário deve ter a capacidade de remover um serviço do sistema.                                                                                                 |
+| RF08 | Listar Serviços                                    | O sistema deve exibir uma lista de todos os serviços cadastrados.                                                                                                 |
+| RF09 | Adicionar Colaborador                              | O sistema deve permitir o registro de novos colaboradores, com informações como nome e cargo.                                                                     |
+| RF10 | Editar Colaborador                                 | O sistema deve permitir a atualização das informações de um colaborador existente, incluindo o cargo.                                                             |
+| RF11 | Excluir Colaborador                                | O usuário deve poder remover um colaborador do sistema.                                                                                                           |
+| RF12 | Listar Colaboradores                               | O sistema deve exibir uma lista de todos os colaboradores cadastrados.                                                                                            |
+| RF13 | Visualizar Atendimentos Concluídos                 | O sistema deve permitir que o usuário veja todos os agendamentos com o status "Concluído".                                                                        |
+| RF14 | Excluir Atendimento Concluído                      | O sistema deve permitir que o usuário exclua atendimentos concluídos.                                                                                             |
+| RF15 | Filtrar Atendimentos Concluídos por Data           | O sistema deve permitir a filtragem dos atendimentos concluídos por data.                                                                                         |
+| RF16 | Configuração de Tema (Claro/Escuro)                | O sistema deve permitir que o usuário alterne entre tema claro e escuro.                                                                                          |
+| RF17 | Configuração de Backup de Dados                    | O sistema deve incluir uma opção para realizar o backup e a restauração dos dados localmente ou na nuvem.                                                         |
+| RF18 | Inicializar Banco de Dados                         | O sistema deve verificar se o banco de dados está pronto para uso e criar as tabelas necessárias caso não existam.                                                |
+| RF19 | Operações de Leitura e Escrita                     | O sistema deve permitir a inserção, edição e exclusão de dados de agendamentos, serviços, e colaboradores, além da recuperação de dados para exibição.            |
+| RF20 | Navegação entre Telas                              | O sistema deve permitir que o usuário navegue facilmente entre as telas de Agendamentos, Serviços, Colaboradores, Gerenciar e Atendimentos Concluídos.           |
+| RF21 | Feedback para o Usuário                            | O sistema deve fornecer feedback visual para o usuário sobre ações bem-sucedidas ou falhas, como a criação e exclusão de um agendamento.                          |
+---
 # Requisitos Não Funcionais
 
 ## 1. Desempenho
@@ -52,7 +78,7 @@
 - **Autenticação via Token:** O aplicativo deve utilizar tokens de autenticação (JWT ou OAuth 2.0) para proteger as interações com a API, garantindo que apenas usuários autenticados possam acessar os endpoints protegidos.
 - **SSL/TLS:** Toda comunicação entre o aplicativo e a API deve ser criptografada usando SSL/TLS, para garantir a privacidade e segurança dos dados em trânsito.
 
-Esses requisitos garantem que o aplicativo seja seguro, performático, fácil de usar, escalável e compatível com diferentes dispositivos, proporcionando uma experiência de usuário de alta qualidade.
+---
 
 # Tecnologias, Versões, Módulos e Bibliotecas
 
@@ -93,3 +119,4 @@ Esses requisitos garantem que o aplicativo seja seguro, performático, fácil de
 - **expo-constants:** Acessa constantes nativas do dispositivo, como IDs ou informações do sistema.
 - **react-native-vector-icons:** Conjunto de ícones para uso nos botões e demais partes da UI.
 - **expo-secure-store:** Armazenamento seguro de dados sensíveis, como tokens de autenticação.
+
