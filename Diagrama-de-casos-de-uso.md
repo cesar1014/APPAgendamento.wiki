@@ -7,4 +7,22 @@
 O usuário é o ator responsável por navegar e alterar as informações contidas no aplicativo.
 
 ## Iniciar aplicativo:
-Corresponde a ação do usuário abrir o aplicativo e o mesmo iniciar o carregamento dos recursos e informações.
+Permitir ao usuário iniciar o aplicativo e acessar a tela inicial.
+
+## Visualizar Agendamentos:
+Exibir ao usuário a lista de agendamentos disponíveis.
+
+## Criar Novo Agendamento:
+Permitir ao usuário criar um novo agendamento selecionando o serviço e o colaborador.
+
+## Visualizar Serviços:
+Exibir ao usuário a lista de serviços disponíveis.
+
+## Visualizar Colaboradores:
+Exibir ao usuário a lista de colaboradores disponíveis.
+
+## Editar Agendamento:
+Permitir ao usuário modificar um agendamento existente.
+
+## Excluir Agendamento:
+Permitir ao usuário excluir um agendamento existente.
