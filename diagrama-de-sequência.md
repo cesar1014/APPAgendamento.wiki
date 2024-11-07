@@ -1,4 +1,4 @@
-# Diagrama de Fluxo
+# Diagrama de sequência
 
 ![Untitled diagram-2024-11-07-001306](https://github.com/user-attachments/assets/72dfc0d4-d2ab-4219-8b85-e6a775a16250)
 
