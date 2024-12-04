@@ -47,3 +47,13 @@ Nesta tabela ficará registrado todos os atendimentos salvos pelo usuário, esta
 | appointmentId       | INTEGER    | NOT NULL |  appointments(id) | Identificador estrangeiro da tabela appointments|
 | serviceDescription  | Text       | NOT NULL |       Não         | Descrição do serviço a ser feito                |
 | colabororId         | INTEGER    | NOT NULL | colaboradores(id) | Identificador estrangeiro da tabela colaborares |
+
+
+### Tabela: TEMA
+Nesta tabela ficará registrado todos os atendimentos salvos pelo usuário, estando concluídos ou não.
+| Campo               | Tipo       |   Nulo?  | Chave Estrangeira |  Descrição                                      |
+|---------------------|------------|----------|-------------------|-------------------------------------------------|
+| Id                  | PK INTEGER | NOT NULL |       Não         | Identificador único do atendimento              |
+| appointmentId       | INTEGER    | NOT NULL |  appointments(id) | Identificador estrangeiro da tabela appointments|
+| serviceDescription  | Text       | NOT NULL |       Não         | Descrição do serviço a ser feito                |
+| colabororId         | INTEGER    | NOT NULL | colaboradores(id) | Identificador estrangeiro da tabela colaborares |
