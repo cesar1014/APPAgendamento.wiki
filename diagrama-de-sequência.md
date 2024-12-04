@@ -1,57 +1,156 @@
 # Diagrama de sequência
 
-![Diagramly_2024-12-04T00_49_47 207Z](https://github.com/user-attachments/assets/5d664cee-75c1-429a-8d2c-e74c7ba03228)
+
+![Diagramly_2024-12-04T03_59_35 752Z](https://github.com/user-attachments/assets/202be84d-afe5-4900-9bb4-dca77706c0e0)
+
+## Funções no **ThemeContext**
+
+- **`useEffect()`**:  
+  Executa ao iniciar o aplicativo para carregar o tema salvo no `AsyncStorage` e definir o tema atual.
+
+- **`getItem('theme')`**:  
+  Recupera o tema armazenado no `AsyncStorage` (valor pode ser `'light'` ou `'dark'`).
+
+- **`setIsDarkMode()`**:  
+  Atualiza o estado do tema no contexto, permitindo alternar entre o modo claro e escuro.
+
+- **`defineTema()`**:  
+  Aplica o tema definido pelo usuário (modo claro ou escuro).
 
 
-# Funções no ThemeContext:
+---
 
-- **useEffect**: Carrega o tema ao iniciar o aplicativo.
-- **getItem('theme')**: Recupera o tema armazenado no AsyncStorage.
-- **setIsDarkMode**: Altera o estado do tema (claro ou escuro) no componente.
-- **defineTema**: Aplica o tema definido pelo usuário.
+## Funções na **TelaAgendamento**
 
-# Funções na TelaAgendamento:
+- **`getAppointments()`**:  
+  Consulta todos os agendamentos no banco de dados SQLite.
 
-- **getAppointments()**: Consulta os agendamentos no banco de dados SQLite.
-- **getServices()**: Consulta os serviços no banco de dados SQLite.
-- **getCollaborators()**: Consulta os colaboradores no banco de dados SQLite.
-- **getItem('theme')**: Verifica as preferências de tema armazenadas.
+- **`getServices()`**:  
+  Consulta todos os serviços no banco de dados SQLite.
 
-# Funções na TelaColaboradores:
+- **`getCollaborators()`**:  
+  Consulta todos os colaboradores no banco de dados SQLite.
 
-- **getCollaborators()**: Consulta os colaboradores no banco de dados SQLite.
-- **addCollaborator()**: Adiciona um novo colaborador no banco de dados.
-- **updateCollaborator()**: Atualiza os dados de um colaborador.
-- **deleteCollaborator()**: Exclui um colaborador do banco de dados.
+- **`getItem('theme')`**:  
+  Recupera a preferência de tema do usuário armazenada no `AsyncStorage`.
 
-# Funções na TelaAtendimento:
 
-- **getAppointments()**: Recupera os detalhes do agendamento para iniciar o atendimento.
-- **getItem('theme')**: Verifica as preferências de tema armazenadas.
+---
 
-# Funções na TelaAtendimentosConcluidos:
+## Funções na **TelaColaboradores**
 
-- **getCompletedAppointments()**: Recupera a lista de atendimentos concluídos do banco de dados.
-- **getItem('theme')**: Verifica as preferências de tema armazenadas.
+- **`getCollaborators()`**:  
+  Recupera todos os colaboradores do banco de dados SQLite.
 
-# Funções na TelaServicos:
+- **`addCollaborator()`**:  
+  Adiciona um novo colaborador no banco de dados SQLite.
 
-- **getServices()**: Consulta os serviços no banco de dados SQLite.
-- **addService()**: Adiciona um novo serviço no banco de dados.
-- **updateService()**: Atualiza as informações de um serviço.
-- **deleteService()**: Exclui um serviço do banco de dados.
+- **`updateCollaborator()`**:  
+  Atualiza os dados de um colaborador existente no banco de dados SQLite.
 
-# Funções na TelaClientesAtendidos:
+- **`deleteCollaborator()`**:  
+  Exclui um colaborador do banco de dados SQLite.
 
-- **getClients()**: Consulta os clientes atendidos no banco de dados SQLite.
-- **getItem('theme')**: Verifica as preferências de tema armazenadas.
 
-# Funções na SettingsScreen:
+---
 
-- **getItem('storeData')**: Recupera os dados de configuração do estabelecimento.
-- **updateStoreData()**: Atualiza as informações do estabelecimento no banco de dados SQLite.
-- **setItem('storeData')**: Atualiza os dados do estabelecimento no AsyncStorage.
+## Funções na **TelaAtendimento**
 
+- **`getAppointments()`**:  
+  Recupera os detalhes do agendamento necessário para iniciar o atendimento no banco de dados SQLite.
+
+- **`getItem('theme')`**:  
+  Recupera a preferência de tema do usuário armazenada no `AsyncStorage`.
+
+
+---
+
+## Funções na **TelaAtendimentosConcluidos**
+
+- **`getCompletedAppointments()`**:  
+  Recupera a lista de atendimentos concluídos do banco de dados SQLite.
+
+- **`getItem('theme')`**:  
+  Recupera a preferência de tema do usuário armazenada no `AsyncStorage`.
+
+
+---
+
+## Funções na **TelaServicos**
+
+- **`getServices()`**:  
+  Consulta todos os serviços no banco de dados SQLite.
+
+- **`addService()`**:  
+  Adiciona um novo serviço no banco de dados SQLite.
+
+- **`updateService()`**:  
+  Atualiza as informações de um serviço no banco de dados SQLite.
+
+- **`deleteService()`**:  
+  Exclui um serviço do banco de dados SQLite.
+
+
+---
+
+## Funções na **TelaClientesAtendidos**
+
+- **`getClients()`**:  
+  Consulta os clientes atendidos no banco de dados SQLite.
+
+- **`getItem('theme')`**:  
+  Recupera a preferência de tema do usuário armazenada no `AsyncStorage`.
+
+
+---
+
+## Funções na **SettingsScreen**
+
+- **`getItem('storeData')`**:  
+  Recupera os dados de configuração do estabelecimento (como nome, telefone, etc.) armazenados no `AsyncStorage`.
+
+- **`updateStoreData()`**:  
+  Atualiza as informações do estabelecimento no banco de dados SQLite.
+
+- **`setItem('storeData')`**:  
+  Atualiza as informações do estabelecimento no `AsyncStorage`.
+
+
+---
+
+## Funções na **TelaBemVindo**, **TelaInicializacao**, **TelaIntroducao**, **TelaGerenciar** e **TelaInicial**
+
+- **`ExibeTelaBemVindo()`**:  
+  Exibe a tela de boas-vindas ao iniciar o aplicativo.
+
+- **`carregarConfiguracoesIniciais()`**:  
+  Carrega as configurações iniciais, como tema e dados essenciais, do `AsyncStorage`.
+
+- **`ExibeTelaIntroducao()`**:  
+  Exibe a tela de introdução, geralmente usada para guiar o usuário nas primeiras interações.
+
+- **`PularIntroducao()`**:  
+  Pula a tela de introdução e vai diretamente para a tela de navegação principal.
+
+- **`NavegaParaTelaGerenciar()`**:  
+  Navega para a tela de gerenciamento de dados, onde o usuário pode gerenciar colaboradores, serviços e outras informações.
+
+- **`NavegaParaTelaServicos()`**:  
+  Navega para a tela de gerenciamento de serviços.
+
+- **`FiltrarClientesAtendidos()`**:  
+  Filtra e exibe os clientes atendidos de acordo com critérios definidos (como data).
+
+
+---
+
+## Funções de **Alteração de Tema**
+
+- **`AlternarTema()`**:  
+  Alterna entre os temas (modo claro e escuro).
+
+- **`setIsDarkMode()`**:  
+  Atualiza o estado do tema para refletir a alteração feita pelo usuário.
 
 
 
