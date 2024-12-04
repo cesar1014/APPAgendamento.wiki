@@ -23,6 +23,10 @@
 | RF19 | Operações de Leitura e Escrita                     | O sistema deve permitir a inserção, edição e exclusão de dados de agendamentos, serviços, e colaboradores, além da recuperação de dados para exibição.            |
 | RF20 | Navegação entre Telas                              | O sistema deve permitir que o usuário navegue facilmente entre as telas de Agendamentos, Serviços, Colaboradores, Gerenciar e Atendimentos Concluídos.           |
 | RF21 | Feedback para o Usuário                            | O sistema deve fornecer feedback visual para o usuário sobre ações bem-sucedidas ou falhas, como a criação e exclusão de um agendamento.                          |
+| RF22 | Tema Escuro e Claro                            | O aplicativo deve permitir a personalização da interface com base no tema selecionado, ajustando dinamicamente cores e estilos de todos os componentes.                          |
+| RF23 | Importação de Serviços                            | O aplicativo deve possibilitar a importação de serviços a partir de fontes externas, permitindo ao usuário adicionar e personalizar serviços oferecidos.                          |
+| RF24 | Atualização de Dados                            | O aplicativo deve atualizar e persistir dados (como serviços e configurações) localmente ou remotamente, mantendo a consistência entre acessos.                          |
+
 ---
 # Requisitos Não Funcionais
 
