@@ -1,7 +1,7 @@
 
 
+![49858b4d-21b1-4cb1-8e30-6f46b49eb10b](https://github.com/user-attachments/assets/79ec0c65-ec0a-4546-9be0-bcf236dd1e5d)
 
-![Fundo para Panfleto em branco divertido colorido](https://github.com/user-attachments/assets/add48da9-37f1-45f2-a93b-c33b28b3e506)
 
 ## Usuário:
 O usuário é o ator responsável por navegar e alterar as informações contidas no aplicativo.
@@ -26,3 +26,9 @@ Permitir ao usuário modificar um agendamento existente.
 
 ## Excluir Agendamento:
 Permitir ao usuário excluir um agendamento existente.
+
+## Tema Padrao do Sistema
+Permite o usuario alterar o tema de claro para escuro.
+
+## Editar Dados da Empresa
+Permite o usuario alterar os dados da empresa ou inserir novos.
