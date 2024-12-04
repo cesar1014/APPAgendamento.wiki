@@ -51,3 +51,5 @@ Nesta tabela ficará registrado todos os atendimentos salvos pelo usuário, esta
 
 ### Tema
 O código armazena a preferência de tema (claro ou escuro) do usuário no AsyncStorage. Quando o usuário alterna o tema, a função toggleTheme altera o estado isDarkMode, que define o tema atual (claro ou escuro). Em seguida, essa preferência é salva no AsyncStorage usando o método setItem, com o valor 'dark' ou 'light'. Ao iniciar o aplicativo, a função loadTheme é chamada para verificar a preferência salva, utilizando o método getItem do AsyncStorage. Com base no valor recuperado (se for 'dark' ou 'light'), o estado isDarkMode é ajustado, garantindo que o aplicativo carregue o tema preferido do usuário, mesmo após o fechamento e reabertura.
+
+### Importação de Serviços
