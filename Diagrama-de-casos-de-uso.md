@@ -1,6 +1,7 @@
 
 
-![49858b4d-21b1-4cb1-8e30-6f46b49eb10b](https://github.com/user-attachments/assets/79ec0c65-ec0a-4546-9be0-bcf236dd1e5d)
+![1f4df47b-deaf-4f73-a5db-c90c3732acdb](https://github.com/user-attachments/assets/7506e6e0-fcbb-435c-8bfd-92464ff2e2b2)
+
 
 
 ## Usuário:
@@ -32,3 +33,6 @@ Permite o usuario alterar o tema de claro para escuro.
 
 ## Editar Dados da Empresa
 Permite o usuario alterar os dados da empresa ou inserir novos.
+
+## Importar Serviços
+Faz com que os serviços sejam trazidos novamente a aplicação.
